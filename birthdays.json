@@ -1,0 +1,20 @@
+{
+    "members": [
+        {
+            "name": "AnhVH",
+            "birthday": "20/01"
+        },
+        {
+            "name": "Nguyễn Văn A",
+            "birthday": "05/01"
+        },
+        {
+            "name": "Trần Thị B",
+            "birthday": "15/03"
+        },
+        {
+            "name": "Lê Văn C",
+            "birthday": "20/07"
+        }
+    ]
+}

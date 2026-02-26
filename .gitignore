@@ -43,3 +43,15 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Backup files
+*.backup
+
+# Runtime state
+update_sent.flag
+
+# Dữ liệu nghỉ/muộn nhân viên (không commit - chứa dữ liệu cá nhân)
+leave_logs/
+
+# AI assistant
+.claude/
